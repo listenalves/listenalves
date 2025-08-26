@@ -24,7 +24,7 @@ Atualmente estou cursando **Análise e Desenvolvimento de Sistemas** e dando meu
 
 ![Linguagens Mais Usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=seuusername&layout=compact&theme=radical)
 
-### 🌱 Metas de Aprendizado para 2024
+### 🌱 Metas de Aprendizado para 2025
 
 - [ ] Dominar os fundamentos de uma linguagem de programação
 - [ ] Compreender algoritmos e estruturas de dados básicas
